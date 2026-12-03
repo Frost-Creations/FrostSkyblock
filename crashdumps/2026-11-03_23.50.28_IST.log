@@ -1,0 +1,400 @@
+Axolotl-PM Crash Dump Tue Nov 3 23:50:28 IST 2026
+
+Axolotl-PM version: 5.51.1 [Protocol 2225]
+Git commit: 0000000000000000000000000000000000000000
+PHP version: 8.4.27
+OS: WINNT, win
+
+A PLUGIN WAS INVOLVED IN THIS CRASH
+BAD PLUGIN: FrostCore
+
+Thread: Main
+Error: pocketmine\inventory\BaseInventory::setItem(): Argument #2 ($item) must be of type pocketmine\item\Item, null given, called in D:\FrostNet\plugins\FrostSkyblockCore\src\FrostNetwork\SkyblockCore\listeners\EventListener.php on line 88
+File: pmsrc/src/inventory/BaseInventory
+Line: 72
+Type: TypeError
+Backtrace:
+#0 plugins/FrostSkyblockCore/src/FrostNetwork/SkyblockCore/listeners/EventListener(88): pocketmine\inventory\BaseInventory->setItem(int 8, null)
+#1 pmsrc/src/event/RegisteredListener(73): FrostNetwork\SkyblockCore\listeners\EventListener->onJoin(object pocketmine\event\player\PlayerJoinEvent#165277)
+#2 pmsrc/src/event/Event(63): pocketmine\event\RegisteredListener->callEvent(object pocketmine\event\player\PlayerJoinEvent#165277)
+#3 pmsrc/src/player/Player(965): pocketmine\event\Event->call()
+#4 pmsrc/src/network/mcpe/NetworkSession(1074): pocketmine\player\Player->doFirstSpawn()
+#5 pmsrc/src/network/mcpe/handler/SpawnResponsePacketHandler(45): pocketmine\network\mcpe\NetworkSession->onClientSpawnResponse()
+#6 pmsrc/vendor/axolotl-pm/bedrock-protocol/src/SetLocalPlayerAsInitializedPacket(44): pocketmine\network\mcpe\handler\SpawnResponsePacketHandler->handleSetLocalPlayerAsInitialized(object pocketmine\network\mcpe\protocol\SetLocalPlayerAsInitializedPacket#165027)
+#7 pmsrc/src/network/mcpe/NetworkSession(563): pocketmine\network\mcpe\protocol\SetLocalPlayerAsInitializedPacket->handle(object pocketmine\network\mcpe\handler\SpawnResponsePacketHandler#185429)
+#8 pmsrc/src/network/mcpe/NetworkSession(464): pocketmine\network\mcpe\NetworkSession->handleDataPacket(object pocketmine\network\mcpe\protocol\SetLocalPlayerAsInitializedPacket#165027, string[2] q.)
+#9 pmsrc/src/network/mcpe/nethernet/NetherNetInterface(348): pocketmine\network\mcpe\NetworkSession->handleEncoded(string[76] .c.....T..;............N .....3&02.Y..[v+.Xz...e@...J&P-.0.8T........d..I...)
+#10 pmsrc/src/network/mcpe/nethernet/NetherNetInterface(255): pocketmine\network\mcpe\nethernet\NetherNetInterface->handlePacket(int 0, string[76] .c.....T..;............N .....3&02.Y..[v+.Xz...e@...J&P-.0.8T........d..I...)
+#11 pmsrc/src/network/mcpe/nethernet/NetherNetInterface(118): pocketmine\network\mcpe\nethernet\NetherNetInterface->handleMessage()
+#12 pmsrc/src/TimeTrackingSleeperHandler(58): pocketmine\network\mcpe\nethernet\NetherNetInterface->{closure:pocketmine\network\mcpe\nethernet\NetherNetInterface::__construct():114}()
+#13 pmsrc/vendor/pocketmine/snooze/src/SleeperHandler(120): pocketmine\TimeTrackingSleeperHandler->{closure:pocketmine\TimeTrackingSleeperHandler::addNotifier():56}()
+#14 pmsrc/src/TimeTrackingSleeperHandler(77): pocketmine\snooze\SleeperHandler->processNotifications()
+#15 pmsrc/vendor/pocketmine/snooze/src/SleeperHandler(79): pocketmine\TimeTrackingSleeperHandler->processNotifications()
+#16 pmsrc/src/Server(1787): pocketmine\snooze\SleeperHandler->sleepUntil(float 1793730028.805)
+#17 pmsrc/src/Server(1135): pocketmine\Server->tickProcessor()
+#18 pmsrc/src/PocketMine(367): pocketmine\Server->__construct(object pocketmine\thread\ThreadSafeClassLoader#6, object pocketmine\utils\MainLogger#2, string[12] D:\FrostNet\, string[20] D:\FrostNet\plugins\)
+#19 pmsrc/src/PocketMine(390): pocketmine\server()
+#20 pmsrc(170): require(string[100] phar://C:/Users/Anas/AppData/Local/Temp/PocketMine-MP-phar-cache.0/PMM1E2.tmp.ta)
+
+Code:
+[63] 		return $this->maxStackSize;
+[64] 	}
+[65] 
+[66] 	public function setMaxStackSize(int $size) : void{
+[67] 		$this->maxStackSize = $size;
+[68] 	}
+[69] 
+[70] 	abstract protected function internalSetItem(int $index, Item $item) : void;
+[71] 
+[72] 	public function setItem(int $index, Item $item) : void{
+[73] 		if($item->isNull()){
+[74] 			$item = VanillaItems::AIR();
+[75] 		}else{
+[76] 			$item = clone $item;
+[77] 		}
+[78] 
+[79] 		$oldItem = $this->getItem($index);
+[80] 
+[81] 		$this->internalSetItem($index, $item);
+[82] 		$this->onSlotChange($index, $oldItem);
+
+Loaded plugins:
+DEVirion 1.3.0 by poggit, SOFe for API(s) 5.0.0
+FrostCore 0.5.0 by Biswajit, touch_grass83 for API(s) 5.0.0
+
+uname -a: Windows NT ANAS 10.0 build 26100 (Windows 11) AMD64
+Zend version: 4.4.27
+Composer libraries: 
+- adhocore/json-comment 1.2.1@651023f9fe52e9efa2198cbaf6e481d1968e2377
+- biswajit/frostcore 2.x-dev@c78866b7fec4546b222e8d02f0b298ee3ac0be5b
+- brick/math 0.14.1@f05858549e5f9d7bb45875a75583240a38a281d0
+- cheprasov/php-redis-client dev-master@5c25517d4eb65997571595248861c56e1d656b7a
+- clue/ndjson-react v1.3.0@392dc165fce93b5bb5c637b67e59619223c931b0
+- composer/pcre 3.3.2@b2bed4734f0cc156ee1fe9c0da2550420d99a21e
+- composer/semver 3.4.4@198166618906cb2de69b95d7d47e5fa8aa1b2b95
+- composer/xdebug-handler 3.0.5@6c1925561632e83d60a44492e0b344cf48ab85ef
+- customiesdevs/customies dev-main@7c3c6b595119f5b1146fb803143473f8997c32e4
+- daverandom/callback-validator unknown@unknown
+- evenement/evenement v3.0.2@0a16b0d71ab13284339abb99d9d2bd813640efbc
+- fidry/cpu-core-counter 1.3.0@db9508f7b1474469d9d3c53b86f817e344732678
+- friendsofphp/php-cs-fixer v3.92.3@2ba8f5a60f6f42fb65758cfb3768434fa2d1c7e8
+- gabbiswajit/await-std dev-master@ec7cc3b74929e72c742176c588e99635727e692d
+- guzzlehttp/guzzle 7.10.0@b51ac707cfa420b7bfd4e4d5e510ba8008e822b4
+- guzzlehttp/promises 2.3.0@481557b130ef3790cf82b713667b43030dc9c957
+- guzzlehttp/psr7 2.8.0@21dc724a0583619cd1652f673303492272778051
+- ivancraft623/pathfinder dev-main@dfd543e741aba033e57ff01c8b99ff0f13dc63c9
+- jakub-onderka/php-console-color unknown@unknown
+- muqsit/preprocessor dev-master@bccc89cfd37455dc82d30251622ed74ae8f0523d
+- myclabs/deep-copy 1.13.4@07d290f0c47959fd5eed98c95ee5602db07e0b6a
+- nethergamesmc/libasyncurl dev-master@48c9b0a70992c2756a0ab1a1ce7ad74b88763f01
+- netresearch/jsonmapper v5.0.0@8c64d8d444a5d764c641ebe97e0e3bc72b25bf6c
+- nikic/php-parser v5.7.0@dca41cd15c2ac9d055ad70dbfd011130757d1f82
+- phar-io/manifest 2.0.4@54750ef60c58e43759730615a392c31c80e23176
+- phar-io/version 3.2.1@4f7fd7836c6f332bb2933569e566a0d6c4cbed74
+- php-parallel-lint/php-console-color v1.0.1@7adfefd530aa2d7570ba87100a99e2483a543b88
+- phpstan/phpstan 2.1.33@9e800e6bee7d5bd02784d4c6069b48032d16224f
+- phpunit/php-code-coverage 10.1.16@7e308268858ed6baedc8704a304727d20bc07c77
+- phpunit/php-file-iterator 4.1.0@a95037b6d9e608ba092da1b23931e537cadc3c3c
+- phpunit/php-invoker 4.0.0@f5e568ba02fa5ba0ddd0f618391d5a9ea50b06d7
+- phpunit/php-text-template 3.0.1@0c7b06ff49e3d5072f057eb1fa59258bf287a748
+- phpunit/php-timer 6.0.0@e2a2d67966e740530f4a3343fe2e030ffdc1161d
+- phpunit/phpunit 10.5.60@f2e26f52f80ef77832e359205f216eeac00e320c
+- pocketmine/bedrock-block-upgrade-schema 5.2.0@5d7889c9a1cdf9e3cd814d2a104ad69b75116ec7
+- pocketmine/bedrock-data 6.3.0+bedrock-1.21.130@e9097a1f87cea40354ad59fad43e28fc097d800f
+- pocketmine/bedrock-item-upgrade-schema 1.16.0@8c48ceaa72d390e89c4dbff9542aa4dfa734057d
+- pocketmine/bedrock-protocol 54.0.0+bedrock-1.21.130@62fcc5997300bbeb5974d8c58328d9e94e9da8b4
+- pocketmine/binaryutils 0.2.7@14c044afa33cb581b4a6d1ea04a87e0bc99e824b
+- pocketmine/callback-validator 1.0.4@143fa6e13254f1ab90c31b223982016f95635c37
+- pocketmine/color 0.3.1@a0421f1e9e0b0c619300fb92d593283378f6a5e1
+- pocketmine/errorhandler 0.7.1@84c9ec829163f21ced425d8f3b27d32f908e87fb
+- pocketmine/log 0.4.0@e6c912c0f9055c81d23108ec2d179b96f404c043
+- pocketmine/math 1.0.0@dc132d93595b32e9f210d78b3c8d43c662a5edbf
+- pocketmine/nbt 1.2.0@51b8d6a97065fb93e0b4f660b65164b6e1ed2fff
+- pocketmine/pocketmine-mp 5.39.1@5675bdf2f84c86c97ce9d0beb3c5db3b0fc0ae79
+- pocketmine/raklib 1.2.1@669eb4d1e644f91437323ef24ce3ee985182b829
+- pocketmine/raklib-ipc 1.0.1@ce632ef2c6743e71eddb5dc329c49af6555f90bc
+- pocketmine/snooze 0.5.0@a86d9ee60ce44755d166d3c7ba4b8b8be8360915
+- psr/container 2.0.2@c71ecc56dfe541dbd90c5360474fbc405f8d5963
+- psr/event-dispatcher 1.0.0@dbefd12671e8a14ec7f180cab83036ed26714bb0
+- psr/event-dispatcher-implementation unknown@unknown
+- psr/http-client 1.0.3@bb5906edc1c324c9a05aa0873d40117941e5fa90
+- psr/http-client-implementation unknown@unknown
+- psr/http-factory 1.1.0@2b4765fddfe3b508ac62f829e852b1501d3f6e8a
+- psr/http-factory-implementation unknown@unknown
+- psr/http-message 2.0@402d35bcb92c70c026d1a6a9883f06b2ead23d71
+- psr/http-message-implementation unknown@unknown
+- psr/log 3.0.2@f16e1d5863e37f8d8c2a01719f5b34baa2b714d3
+- psr/log-implementation unknown@unknown
+- ralouphie/getallheaders 3.0.3@120b605dfeb996808c31b6477290a714d356e822
+- ramsey/collection 2.1.1@344572933ad0181accbf4ba763e85a0306a8c5e2
+- ramsey/uuid 4.9.2@8429c78ca35a09f27565311b98101e2826affde0
+- react/cache v1.2.0@d47c472b64aa5608225f47965a484b75c7817d5b
+- react/child-process v0.6.7@970f0e71945556422ee4570ccbabaedc3cf04ad3
+- react/dns v1.14.0@7562c05391f42701c1fccf189c8225fece1cd7c3
+- react/event-loop v1.6.0@ba276bda6083df7e0050fd9b33f66ad7a4ac747a
+- react/promise v3.3.0@23444f53a813a3296c1368bb104793ce8d88f04a
+- react/socket v1.17.0@ef5b17b81f6f60504c539313f94f2d826c5faa08
+- react/stream v1.4.0@1e5b0acb8fe55143b5b426817155190eb6f5b18d
+- rhumsaa/uuid unknown@unknown
+- sebastian/cli-parser 2.0.1@c34583b87e7b7a8055bf6c450c2c77ce32a24084
+- sebastian/code-unit 2.0.0@a81fee9eef0b7a76af11d121767abc44c104e503
+- sebastian/code-unit-reverse-lookup 3.0.0@5e3a687f7d8ae33fb362c5c0743794bbb2420a1d
+- sebastian/comparator 5.0.4@e8e53097718d2b53cfb2aa859b06a41abf58c62e
+- sebastian/complexity 3.2.0@68ff824baeae169ec9f2137158ee529584553799
+- sebastian/diff 5.1.1@c41e007b4b62af48218231d6c2275e4c9b975b2e
+- sebastian/environment 6.1.0@8074dbcd93529b357029f5cc5058fd3e43666984
+- sebastian/exporter 5.1.4@0735b90f4da94969541dac1da743446e276defa6
+- sebastian/global-state 6.0.2@987bafff24ecc4c9ac418cab1145b96dd6e9cbd9
+- sebastian/lines-of-code 2.0.2@856e7f6a75a84e339195d48c556f23be2ebf75d0
+- sebastian/object-enumerator 5.0.0@202d0e344a580d7f7d04b3fafce6933e59dae906
+- sebastian/object-reflector 3.0.0@24ed13d98130f0e7122df55d06c5c4942a577957
+- sebastian/recursion-context 5.0.1@47e34210757a2f37a97dcd207d032e1b01e64c7a
+- sebastian/type 4.0.0@462699a16464c3944eefc02ebdd77882bd3925bf
+- sebastian/version 4.0.1@c51fa83a5d8f43f1402e3f32a005e6262244ef17
+- sof3/await-generator 3.6.1@90f4dda776eaf9bcb4693599c61c42e4c584a73f
+- stichoza/google-translate-php v4.1.7@14f6a9c84cd860910706ee3a668fba8a0a1aac0f
+- symfony/console v8.0.1@fcb73f69d655b48fcb894a262f074218df08bd58
+- symfony/deprecation-contracts v3.6.0@63afe740e99a13ba87ec199bb07bbdee937a5b62
+- symfony/event-dispatcher v8.0.0@573f95783a2ec6e38752979db139f09fec033f03
+- symfony/event-dispatcher-contracts v3.6.0@59eb412e93815df44f05f342958efa9f46b1e586
+- symfony/event-dispatcher-implementation unknown@unknown
+- symfony/filesystem v6.4.30@441c6b69f7222aadae7cbf5df588496d5ee37789
+- symfony/finder v8.0.0@7598dd5770580fa3517ec83e8da0c9b9e01f4291
+- symfony/options-resolver v8.0.0@d2b592535ffa6600c265a3893a7f7fd2bad82dd7
+- symfony/polyfill-ctype unknown@unknown
+- symfony/polyfill-intl-grapheme v1.33.0@380872130d3a5dd3ace2f4010d95125fde5d5c70
+- symfony/polyfill-intl-normalizer v1.33.0@3833d7255cc303546435cb650316bff708a1c75c
+- symfony/polyfill-mbstring unknown@unknown
+- symfony/polyfill-php80 v1.33.0@0cc9dd0f17f61d8131e7df6b84bd344899fe2608
+- symfony/polyfill-php81 v1.33.0@4a4cfc2d253c21a5ad0e53071df248ed48c6ce5c
+- symfony/polyfill-php84 v1.33.0@d8ced4d875142b6a7426000426b8abc631d6b191
+- symfony/process v8.0.0@a0a750500c4ce900d69ba4e9faf16f82c10ee149
+- symfony/service-contracts v3.6.1@45112560a3ba2d715666a509a0bc9521d10b6c43
+- symfony/stopwatch v8.0.0@67df1914c6ccd2d7b52f70d40cf2aea02159d942
+- symfony/string v8.0.1@ba65a969ac918ce0cc3edfac6cdde847eba231dc
+- theseer/tokenizer 1.3.1@b7489ce515e168639d17feec34b8847c326b0b3c
+- axolotl-pm/bedrock-block-upgrade-schema 5.5.0@25b40fbb4866caab71d21793ddbe9636acc1fb05
+- axolotl-pm/bedrock-data 6.10.0+bedrock-1.26.60@aeb5f24894f1873dde6f7b4f39490ad85ce59094
+- axolotl-pm/bedrock-item-upgrade-schema 1.20.0@1945fa451cfba4a0aa7b738da697f7e5687d7b45
+- axolotl-pm/bedrock-protocol 64.0.0+bedrock-1.26.60@f9d8b40da3940cef8242b0da34ba41fe49ea7364
+- axolotl-pm/nethernet 0.3.2@16c25367f0bb310215b71cad3393b3b451891b16
+- axolotl-pm/pocketmine-mp 1.0.0+no-version-set@unknown
+- axolotl-pm/xoroshiro128pp 0.1.0@02e3fb6bbfa53e0025c08b08e5e83b092cdef3eb
+
+----------------------REPORT THE DATA BELOW THIS LINE-----------------------
+
+===BEGIN CRASH DUMP===
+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
+===END CRASH DUMP===

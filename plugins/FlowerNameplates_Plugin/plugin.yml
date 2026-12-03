@@ -1,0 +1,23 @@
+name: FlowerNameplates
+version: 1.0.0
+main: dedou3d\NameplatePlugin\Main
+api: ["5.0.0"]
+author: dedou3d
+description: Custom Flower Nameplate Manager for PocketMine-MP
+
+commands:
+  nameplate:
+    description: Custom flower nameplate manager
+    permission: nameplate.cmd
+    aliases: ["np"]
+
+permissions:
+  nameplate.cmd:
+    default: true
+    description: Access to nameplate commands
+  nameplate.use:
+    default: op
+    description: Allows self-equipping nameplates
+  nameplate.admin:
+    default: op
+    description: Allows setting or removing player nameplates

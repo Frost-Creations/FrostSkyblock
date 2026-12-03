@@ -1,0 +1,1525 @@
+2026-11-26 [05:12:26.120] [Server thread/INFO]: Loading server configuration
+2026-11-26 [05:12:26.155] [Server thread/INFO]: Selected English (eng) as the base language
+2026-11-26 [05:12:26.159] [Server thread/INFO]: Starting Minecraft: Bedrock Edition server version v26.60
+2026-11-26 [05:12:26.167] [Server thread/WARNING]: Online mode is disabled. The server will not verify that players are authenticated to Xbox Live.
+2026-11-26 [05:12:26.167] [Server thread/WARNING]: While this makes it possible to connect without internet access, it also allows hackers to connect with any username they choose.
+2026-11-26 [05:12:26.168] [Server thread/WARNING]: To enable authentication, set "xbox-auth" to "true" in server.properties.
+2026-11-26 [05:12:26.428] [Server thread/INFO]: This server is running Axolotl-PM version 5.51.1
+2026-11-26 [05:12:26.428] [Server thread/INFO]: Axolotl-PM is distributed under the LGPL License
+2026-11-26 [05:12:27.912] [Server thread/INFO]: Loading resource packs...
+2026-11-26 [05:12:27.956] [Server thread/INFO]: Loading FrostCore v0.5.0
+2026-11-26 [05:12:28.091] [Server thread/INFO]: Loading DEVirion v1.3.0
+2026-11-26 [05:12:28.098] [Server thread/INFO]: [DEVirion] Loading virion InvMenu v4.7.5 by Muqsit (antigen: muqsit\invmenu)
+2026-11-26 [05:12:28.099] [Server thread/INFO]: [DEVirion] Loading virion Pathfinder v0.0.3 by IvanCraft623 (antigen: IvanCraft623\Pathfinder)
+2026-11-26 [05:12:28.100] [Server thread/INFO]: [DEVirion] Loading virion SimplePacketHandler v0.1.5 by Muqsit (antigen: muqsit\simplepackethandler)
+2026-11-26 [05:12:28.100] [Server thread/WARNING]: [DEVirion] Virions should be bundled into plugins, not redistributed separately! Do NOT use DEVirion on production servers!!
+2026-11-26 [05:12:28.114] [Server thread/INFO]: Loading FlowerNameplates v1.0.0
+2026-11-26 [05:12:28.120] [Server thread/INFO]: Loading Customies-Axolotl v1.9.0
+2026-11-26 [05:12:28.136] [Server thread/INFO]: Loading FrostPanelAgent v1.0.0
+2026-11-26 [05:12:28.141] [Server thread/INFO]: Loading BuilderTools v2.0.0-beta1
+2026-11-26 [05:12:28.180] [Server thread/INFO]: Enabling DEVirion v1.3.0
+2026-11-26 [05:12:28.413] [Server thread/INFO]: Preparing world "Spawn"
+2026-11-26 [05:12:28.424] [Server thread/INFO]: Enabling FrostCore v0.5.0
+2026-11-26 [05:12:28.652] [Server thread/INFO]: [FrostCore] 11 event register !
+2026-11-26 [05:12:30.368] [Server thread/INFO]: [FrostCore] 37 commands register !
+2026-11-26 [05:12:31.179] [AsyncWorker#2 thread/INFO]: [Cyclic Garbage Collector] Run #1 took 49.44 ms (82838 -> 265 roots, 62 cycles collected) - cumulative GC time: 49.44 ms
+2026-11-26 [05:12:31.194] [AsyncWorker#4 thread/INFO]: [Cyclic Garbage Collector] Run #1 took 64.07 ms (82838 -> 265 roots, 62 cycles collected) - cumulative GC time: 64.07 ms
+2026-11-26 [05:12:31.202] [AsyncWorker#3 thread/INFO]: [Cyclic Garbage Collector] Run #1 took 66.29 ms (82838 -> 265 roots, 62 cycles collected) - cumulative GC time: 66.29 ms
+2026-11-26 [05:12:31.202] [AsyncWorker#0 thread/INFO]: [Cyclic Garbage Collector] Run #1 took 62.12 ms (82842 -> 265 roots, 62 cycles collected) - cumulative GC time: 62.12 ms
+2026-11-26 [05:12:31.219] [AsyncWorker#1 thread/INFO]: [Cyclic Garbage Collector] Run #1 took 86.13 ms (82838 -> 265 roots, 62 cycles collected) - cumulative GC time: 86.13 ms
+2026-11-26 [05:12:31.223] [AsyncWorker#5 thread/INFO]: [Cyclic Garbage Collector] Run #1 took 91.97 ms (82838 -> 265 roots, 62 cycles collected) - cumulative GC time: 91.97 ms
+2026-11-26 [05:12:32.339] [Server thread/INFO]: Enabling FlowerNameplates v1.0.0
+2026-11-26 [05:12:32.353] [Server thread/INFO]: Enabling Customies-Axolotl v1.9.0
+2026-11-26 [05:12:32.356] [Server thread/INFO]: [Customies-Axolotl] Host protocol 2225 / 1.26.60: 26.60 (stable API target)
+2026-11-26 [05:12:32.358] [Server thread/INFO]: Enabling FrostPanelAgent v1.0.0
+2026-11-26 [05:12:32.358] [Server thread/INFO]: [FrostPanelAgent] FrostPanelAgent enabling for node: frostnetwork mini7 (hub)
+2026-11-26 [05:12:32.368] [Server thread/INFO]: [FrostPanelAgent] FrostPanelAgent successfully initialized.
+2026-11-26 [05:12:32.368] [Server thread/INFO]: Enabling BuilderTools v2.0.0-beta1
+2026-11-26 [05:12:32.418] [Server thread/WARNING]: We recommend to disable 'memory.async-worker-hard-limit' in pocketmine.yml. By disabling this option will be BuilderTools able to load bigger schematic files.
+2026-11-26 [05:12:32.433] [Server thread/NOTICE]: NetherNet signaling is being served over plain HTTP. Consider configuring TLS certificate and key files.
+2026-11-26 [05:12:32.488] [NetherNet thread/INFO]: Started HTTP signaling on 0.0.0.0:19133
+2026-11-26 [05:12:32.489] [NetherNet thread/INFO]: Started HTTP signaling on [::]:19133
+2026-11-26 [05:12:32.490] [NetherNet thread/INFO]: Started LAN signaling on 0.0.0.0:7551
+2026-11-26 [05:12:32.490] [NetherNet thread/INFO]: Started NetherNet IPC signaling
+2026-11-26 [05:12:32.493] [Server thread/WARNING]: RakNet is deprecated and will be removed in a future release. Please use NetherNet instead.
+2026-11-26 [05:12:32.538] [Server thread/INFO]: Minecraft network interface running on 0.0.0.0:19133
+2026-11-26 [05:12:32.569] [Server thread/INFO]: Minecraft network interface running on [::]:19133
+2026-11-26 [05:12:32.569] [Server thread/INFO]: GS4 Query listener running on 0.0.0.0:19133
+2026-11-26 [05:12:32.569] [Server thread/INFO]: GS4 Query listener running on [::]:19133
+2026-11-26 [05:12:32.571] [Server thread/INFO]: Default game type: Survival Mode
+2026-11-26 [05:12:32.571] [Server thread/INFO]: 
+
+- Chat on Discord: https://discord.axolotl-pm.org
+- Documentation: https://axolotl-pm.org/docs
+- Source code: https://github.com/axolotl-pm/PocketMine-MP
+- Free plugins: https://poggit.pmmp.io/plugins
+- Donations: https://patreon.com/pocketminemp
+- Translate: https://translate.axolotl-pm.org
+- Bug reporting: https://github.com/axolotl-pm/PocketMine-MP/issues
+
+2026-11-26 [05:12:32.571] [Server thread/INFO]: Done (6.457s)! For help, type "help" or "?"
+2026-11-26 [05:12:34.522] [AsyncWorker#0 thread/INFO]: [Cyclic Garbage Collector] Run #2 took 68.53 ms (31954 -> 0 roots, 0 cycles collected) - cumulative GC time: 130.64 ms
+2026-11-26 [05:12:34.528] [AsyncWorker#2 thread/INFO]: [Cyclic Garbage Collector] Run #2 took 76.95 ms (31954 -> 0 roots, 0 cycles collected) - cumulative GC time: 126.38 ms
+2026-11-26 [05:12:34.551] [AsyncWorker#1 thread/INFO]: [Cyclic Garbage Collector] Run #2 took 73.83 ms (31954 -> 0 roots, 0 cycles collected) - cumulative GC time: 159.96 ms
+2026-11-26 [05:12:34.552] [AsyncWorker#4 thread/INFO]: [Cyclic Garbage Collector] Run #2 took 75.38 ms (31954 -> 0 roots, 0 cycles collected) - cumulative GC time: 139.45 ms
+2026-11-26 [05:12:34.556] [AsyncWorker#5 thread/INFO]: [Cyclic Garbage Collector] Run #2 took 76.23 ms (31954 -> 0 roots, 0 cycles collected) - cumulative GC time: 168.20 ms
+2026-11-26 [05:12:34.560] [AsyncWorker#3 thread/INFO]: [Cyclic Garbage Collector] Run #2 took 63.46 ms (31954 -> 0 roots, 0 cycles collected) - cumulative GC time: 129.75 ms
+2026-11-26 [05:12:42.955] [Server thread/INFO]: [NetworkSession: 127.0.0.1 53604] Session opened
+2026-11-26 [05:12:43.039] [Server thread/INFO]: [NetworkSession: 127.0.0.1 53604] Player: D3VILzYT69
+2026-11-26 [05:12:43.281] [Server thread/INFO]: D3VILzYT69[/127.0.0.1:53604] logged in with entity id 1 at (Spawn, 58, 89, 63)
+2026-11-26 [05:12:43.579] [Server thread/INFO]: [Memory Manager] [Cyclic Garbage Collector] Run #1 took 39.99 ms (130881 -> 0 roots, 0 cycles collected) - cumulative GC time: 39.99 ms
+2026-11-26 [05:12:43.938] [Server thread/WARNING]: [World: Spawn] [Loading chunk 0 2] Deleted unknown entity type mule:tiny_lydia x1
+2026-11-26 [05:12:44.836] [Server thread/INFO]: [Memory Manager] [Cyclic Garbage Collector] Run #2 took 87.09 ms (20184 -> 0 roots, 0 cycles collected) - cumulative GC time: 127.08 ms
+2026-11-26 [05:12:47.624] [Server thread/INFO]: [Memory Manager] [Cyclic Garbage Collector] Run #3 took 55.55 ms (30453 -> 0 roots, 0 cycles collected) - cumulative GC time: 182.63 ms
+2026-11-26 [05:12:48.889] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=3 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:48.892] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=2 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:49.000] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=4 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:49.001] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=4 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 14)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 15)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 16)
+2026-11-26 [05:12:49.001] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=4 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 2)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 5)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 6)
+2026-11-26 [05:12:49.006] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=1 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:49.093] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=5 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 10)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 11)
+2026-11-26 [05:12:49.093] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=5 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 1)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 2)
+2026-11-26 [05:12:49.203] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=6 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 18)
+2026-11-26 [05:12:49.204] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=6 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 6)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 8)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 10)
+2026-11-26 [05:12:49.293] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=7 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 14, 26)
+2026-11-26 [05:12:49.295] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=14 z=7 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 4)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 8)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 9)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:iron_bars"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 13)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 14, 26)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 21)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 22)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 23)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 24)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 27)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 28)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 31)
+2026-11-26 [05:12:49.753] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=3 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:49.755] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=3 v41] [Subchunk y=4 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 12, 13)
+2026-11-26 [05:12:49.756] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=3 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 11, 12, 16)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 13)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 18)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 21)
+2026-11-26 [05:12:49.760] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=2 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:49.762] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=2 v41] [Subchunk y=4 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 5, 10)
+2026-11-26 [05:12:49.763] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=2 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 7, 10)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 13)
+2026-11-26 [05:12:49.848] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=4 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:49.853] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=1 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:50.049] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=6 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 9, 21)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 32)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 33)
+2026-11-26 [05:12:50.052] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=6 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 1, 23)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 4, 19)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 6)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 12)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:iron_bars"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 16)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 18)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 20, 21)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 30)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 31)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 33)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 34)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 37)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 40)
+ - Unknown block ID "minecraft:chain" (palette offsets: 41)
+2026-11-26 [05:12:50.141] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=7 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 10, 22)
+2026-11-26 [05:12:50.144] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=7 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 1, 22)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 4, 39)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 5)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 7, 19, 40)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 8)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:iron_bars"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 11, 23)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 17, 18)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 20)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 27)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 31)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 32)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 42)
+2026-11-26 [05:12:50.790] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=3 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:50.791] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=3 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 3, 4, 6)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 20)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 26)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 27)
+2026-11-26 [05:12:50.794] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=2 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:50.796] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=2 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 7)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 10, 17)
+2026-11-26 [05:12:50.797] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=2 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 4)
+2026-11-26 [05:12:50.898] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=4 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:50.900] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=4 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:normal_stone_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 10)
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 12)
+2026-11-26 [05:12:50.903] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=1 v41] Unexpected trailing data after 3D biomes data
+2026-11-26 [05:12:51.104] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=6 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 8, 16)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 28)
+2026-11-26 [05:12:51.105] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=6 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:gray_stained_glass_pane"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 1, 19)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 4)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 6)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 7)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 8)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 17)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 18)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 24)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 25)
+2026-11-26 [05:12:51.197] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=7 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 16, 17, 20)
+2026-11-26 [05:12:51.198] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=7 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 2)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 3)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 13)
+2026-11-26 [05:12:51.304] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=16 z=8 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 12, 13, 14)
+2026-11-26 [05:12:51.401] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=15 z=8 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 4)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 5)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 9)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 10)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 15)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 16)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:iron_bars"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 18)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 24)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 25)
+2026-11-26 [05:12:52.007] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=17 z=3 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 4)
+2026-11-26 [05:12:52.008] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=17 z=3 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 8)
+2026-11-26 [05:12:52.096] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=17 z=4 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 4, 9, 10)
+2026-11-26 [05:12:52.202] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=17 z=5 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 9)
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 14, 16, 17)
+2026-11-26 [05:12:52.203] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=17 z=5 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 2)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 3)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 4)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 5)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 10)
+2026-11-26 [05:12:52.299] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=17 z=6 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 11)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 12)
+2026-11-26 [05:12:52.302] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=17 z=6 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 2)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 3)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 4)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 5)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 9)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 10)
+2026-11-26 [05:12:52.342] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=6 z=17 v41] [Subchunk y=8 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 3)
+2026-11-26 [05:12:52.503] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=17 z=8 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 11, 12)
+2026-11-26 [05:12:53.150] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=3 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 5, 10, 11)
+2026-11-26 [05:12:53.202] [Server thread/INFO]: [Memory Manager] [Cyclic Garbage Collector] Run #4 took 46.41 ms (40266 -> 0 roots, 0 cycles collected) - cumulative GC time: 229.04 ms
+2026-11-26 [05:12:53.244] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=4 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 4)
+2026-11-26 [05:12:53.245] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=4 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 19)
+2026-11-26 [05:12:53.246] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=4 v41] [Subchunk y=7 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 2)
+2026-11-26 [05:12:53.353] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=5 v41] [Subchunk y=5 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 6)
+2026-11-26 [05:12:53.354] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=5 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 6)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 7)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 8)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 9)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 11)
+2026-11-26 [05:12:53.449] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=6 v41] [Subchunk y=3 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 8, 9, 11)
+2026-11-26 [05:12:53.450] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=6 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 8)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 9)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 10)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 11)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 12)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 13)
+2026-11-26 [05:12:53.496] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=6 z=18 v41] [Subchunk y=8 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:seagrass" (palette offsets: 3, 8, 9)
+2026-11-26 [05:12:53.539] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=7 v41] [Subchunk y=2 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 5, 6)
+2026-11-26 [05:12:53.540] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=7 v41] [Subchunk y=3 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 5, 6, 8)
+2026-11-26 [05:12:53.647] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=8 v41] [Subchunk y=2 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 8, 9)
+2026-11-26 [05:12:53.647] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=8 v41] [Subchunk y=3 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 8, 9)
+2026-11-26 [05:12:53.648] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=8 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 9, 10, 12, 13, 16, 17)
+2026-11-26 [05:12:59.904] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=3 v41] [Subchunk y=7 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 12)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 13)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 15)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 16)
+2026-11-26 [05:12:59.908] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=4 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 6, 7, 8, 9)
+2026-11-26 [05:12:59.909] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=4 v41] [Subchunk y=7 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 2)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 7)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 8)
+2026-11-26 [05:12:59.959] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=5 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 9, 20, 21, 22)
+2026-11-26 [05:13:00.005] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=7 v41] [Subchunk y=1 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 10, 11, 12)
+2026-11-26 [05:13:00.033] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=7 v41] [Subchunk y=2 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 3, 4, 13)
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 16, 25, 45, 48, 50, 51, 52, 53)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 18)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 21)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 22)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 23)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 28)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 31)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 32, 38)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 33)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 35)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 36)
+2026-11-26 [05:13:00.045] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=7 v41] [Subchunk y=3 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 0, 3, 5)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 14)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 15)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 16)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 17)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 21)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 22)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 23)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 24)
+2026-11-26 [05:13:00.048] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=7 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 8)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 11)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 13)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 14)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 15)
+2026-11-26 [05:13:00.080] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=8 v41] [Subchunk y=2 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 9, 16, 24)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 11)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 12)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 14)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 15)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 19)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 20)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 21)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 22)
+2026-11-26 [05:13:00.089] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=8 v41] [Subchunk y=3 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 12)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 13)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=1
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 14)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=1
+  }
+} (palette offsets: 15)
+2026-11-26 [05:13:00.101] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=19 z=8 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 17)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=2
+  }
+} (palette offsets: 20)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:polished_andesite_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=3
+  }
+} (palette offsets: 22)
+ - Deserialize error: Property "minecraft:corner" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:stone_brick_stairs"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+    "upside_down_bit" => TAG_Byte=0
+    "weirdo_direction" => TAG_Int=0
+  }
+} (palette offsets: 23)
+2026-11-26 [05:13:00.120] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=9 v41] [Subchunk y=2 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 6, 7, 8)
+2026-11-26 [05:13:00.122] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=9 v41] [Subchunk y=3 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 5, 6)
+2026-11-26 [05:13:00.137] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=10 v41] [Subchunk y=2 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 11, 12, 15)
+2026-11-26 [05:13:00.137] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=18 z=10 v41] [Subchunk y=3 v9] Errors decoding blocks:
+ - Unknown block ID "minecraft:pointed_dripstone" (palette offsets: 5)
+2026-11-26 [05:13:01.251] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=7 z=19 v41] [Subchunk y=6 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 7)
+2026-11-26 [05:13:01.252] [Server thread/ERROR]: [World Provider: Hub] [Loading chunk x=7 z=19 v41] [Subchunk y=7 v9] Errors decoding blocks:
+ - Deserialize error: Property "minecraft:connection_east" is missing, NBT: TAG_Compound={
+  "name" => TAG_String="minecraft:spruce_fence"
+  "version" => TAG_Int=18176512
+  "states" => TAG_Compound={
+  }
+} (palette offsets: 1)
+2026-11-26 [05:13:13.916] [Server thread/ERROR]: Could not load world "duh": Unsupported format: LevelDB world protocol version 2192 is currently unsupported
+2026-11-26 [05:13:19.466] [Server thread/ERROR]: Could not load world "duh": Unsupported format: LevelDB world protocol version 2192 is currently unsupported
+2026-11-26 [05:14:24.019] [Server thread/INFO]: [Memory Manager] [Cyclic Garbage Collector] Run #5 took 62.63 ms (50107 -> 0 roots, 0 cycles collected) - cumulative GC time: 291.67 ms
+2026-11-26 [05:14:25.812] [Server thread/INFO]: [NetworkSession: D3VILzYT69] Session closed: Client disconnected
+2026-11-26 [05:14:34.947] [Server thread/INFO]: Received signal interrupt, stopping the server
+2026-11-26 [05:14:34.951] [Server thread/INFO]: Disabling DEVirion v1.3.0
+2026-11-26 [05:14:34.952] [Server thread/INFO]: Disabling FrostCore v0.5.0
+2026-11-26 [05:14:34.979] [Server thread/INFO]: Disabling FlowerNameplates v1.0.0
+2026-11-26 [05:14:34.980] [Server thread/INFO]: Disabling Customies-Axolotl v1.9.0
+2026-11-26 [05:14:34.980] [Server thread/INFO]: Disabling FrostPanelAgent v1.0.0
+2026-11-26 [05:14:34.980] [Server thread/INFO]: Disabling BuilderTools v2.0.0-beta1
+2026-11-26 [05:14:34.982] [Server thread/INFO]: Unloading world "Spawn"
+2026-11-26 [05:14:36.106] [Server thread/INFO]: Stopping other threads
