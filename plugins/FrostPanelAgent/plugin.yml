@@ -1,5 +1,0 @@
-name: FrostPanelAgent
-version: 1.0.0
-main: FrostNetwork\FrostPanelAgent\Main
-api: 5.0.0
-description: Remote administration agent for FrostNetwork Admin Panel
