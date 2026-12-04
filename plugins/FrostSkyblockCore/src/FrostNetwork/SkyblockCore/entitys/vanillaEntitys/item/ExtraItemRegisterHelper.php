@@ -1,0 +1,80 @@
+<?php
+
+/**
+ * ███████╗██████╗░░█████╗░░██████╗████████╗███╗░░██╗███████╗████████╗░██╗░░░░░░░██╗░█████╗░██████╗░██╗░░██╗
+ * ██╔════╝██╔══██╗██╔══██╗██╔════╝╚══██╔══╝████╗░██║██╔════╝╚══██╔══╝░██║░░██╗░░██║██╔══██╗██╔══██╗██║░██╔╝
+ * █████╗░░██████╔╝██║░░██║╚█████╗░░░░██║░░░██╔██╗██║█████╗░░░░░██║░░░░╚██╗████╗██╔╝██║░░██║██████╔╝█████═╝░
+ * ██╔══╝░░██╔══██╗██║░░██║░╚═══██╗░░░██║░░░██║╚████║██╔══╝░░░░░██║░░░░░████╔═████║░██║░░██║██╔══██╗██╔═██╗░
+ * ██║░░░░░██║░░██║╚█████╔╝██████╔╝░░░██║░░░██║░╚███║███████╗░░░██║░░░░░╚██╔╝░╚██╔╝░╚█████╔╝██║░░██║██║░╚██╗
+ * ╚═╝░░░░░╚═╝░░╚═╝░╚════╝░╚═════╝░░░░╚═╝░░░╚═╝░░╚══╝╚══════╝░░░╚═╝░░░░░░╚═╝░░░╚═╝░░░╚════╝░╚═╝░░╚═╝╚═╝░░╚═╝
+ *  Copyright (c) 2026-2027 FrostNetwork
+ *  Created by FrostTeam.
+ *
+ *  This file is part of FrostCoreV2 and is protected by copyright law.
+ *  Unauthorized reproduction, distribution, or modification of this file
+ *  or any part of FrostNetwork software is strictly prohibited and may result
+ *  in severe civil and criminal penalties.
+ *
+ *  By using this software, you agree to the terms and conditions outlined in the EULA.
+ *  If you do not agree to these terms, you must not use this software.
+ */
+
+declare(strict_types=1);
+
+namespace FrostNetwork\SkyblockCore\entitys\vanillaEntitys\item;
+
+use pocketmine\data\bedrock\item\ItemTypeNames;
+use pocketmine\data\bedrock\item\SavedItemData;
+use pocketmine\item\Item;
+use pocketmine\item\StringToItemParser;
+use pocketmine\scheduler\AsyncTask;
+use pocketmine\Server;
+use pocketmine\world\format\io\GlobalItemDataHandlers;
+
+final class ExtraItemRegisterHelper
+{
+    public static function init(): void
+    {
+        self::registerItems();
+
+        Server::getInstance()->getAsyncPool()->addWorkerStartHook(function (int $worker): void {
+            Server::getInstance()->getAsyncPool()->submitTaskToWorker(new class extends AsyncTask {
+                public function onRun(): void
+                {
+                    ExtraItemRegisterHelper::registerItems();
+                }
+            }, $worker);
+        });
+    }
+
+    public static function registerItems(): void
+    {
+        self::registerSimpleItem(ItemTypeNames::ENDERMITE_SPAWN_EGG, ExtraVanillaItems::ENDERMITE_SPAWN_EGG(), ['endermite_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::MOOSHROOM_SPAWN_EGG, ExtraVanillaItems::MOOSHROOM_SPAWN_EGG(), ['mooshroom_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::COW_SPAWN_EGG, ExtraVanillaItems::COW_SPAWN_EGG(), ['cow_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::SHEEP_SPAWN_EGG, ExtraVanillaItems::SHEEP_SPAWN_EGG(), ['sheep_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::CREEPER_SPAWN_EGG, ExtraVanillaItems::CREEPER_SPAWN_EGG(), ['creeper_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::CHICKEN_SPAWN_EGG, ExtraVanillaItems::CHICKEN_SPAWN_EGG(), ['chicken_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::PIG_SPAWN_EGG, ExtraVanillaItems::PIG_SPAWN_EGG(), ['pig_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::BAT_SPAWN_EGG, ExtraVanillaItems::BAT_SPAWN_EGG(), ['bat_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::SLIME_SPAWN_EGG, ExtraVanillaItems::SLIME_SPAWN_EGG(), ['slime_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::ENDERMAN_SPAWN_EGG, ExtraVanillaItems::ENDERMAN_SPAWN_EGG(), ['enderman_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::SPIDER_SPAWN_EGG, ExtraVanillaItems::SPIDER_SPAWN_EGG(), ['spider_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::CAVE_SPIDER_SPAWN_EGG, ExtraVanillaItems::CAVE_SPIDER_SPAWN_EGG(), ['cave_spider_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::IRON_GOLEM_SPAWN_EGG, ExtraVanillaItems::IRON_GOLEM_SPAWN_EGG(), ['iron_golem_spawn_egg']);
+        self::registerSimpleItem(ItemTypeNames::SNOW_GOLEM_SPAWN_EGG, ExtraVanillaItems::SNOW_GOLEM_SPAWN_EGG(), ['snow_golem_spawn_egg']);
+    }
+
+    /**
+     * @param string[] $stringToItemParserNames
+     */
+    private static function registerSimpleItem(string $id, Item $item, array $stringToItemParserNames): void
+    {
+        GlobalItemDataHandlers::getDeserializer()->map($id, fn () => clone $item);
+        GlobalItemDataHandlers::getSerializer()->map($item, fn () => new SavedItemData($id));
+
+        foreach ($stringToItemParserNames as $name) {
+            StringToItemParser::getInstance()->register($name, fn () => clone $item);
+        }
+    }
+}

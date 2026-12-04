@@ -1,0 +1,72 @@
+<?php
+
+/**
+ * ███████╗██████╗░░█████╗░░██████╗████████╗███╗░░██╗███████╗████████╗░██╗░░░░░░░██╗░█████╗░██████╗░██╗░░██╗
+ * ██╔════╝██╔══██╗██╔══██╗██╔════╝╚══██╔══╝████╗░██║██╔════╝╚══██╔══╝░██║░░██╗░░██║██╔══██╗██╔══██╗██║░██╔╝
+ * █████╗░░██████╔╝██║░░██║╚█████╗░░░░██║░░░██╔██╗██║█████╗░░░░░██║░░░░╚██╗████╗██╔╝██║░░██║██████╔╝█████═╝░
+ * ██╔══╝░░██╔══██╗██║░░██║░╚═══██╗░░░██║░░░██║╚████║██╔══╝░░░░░██║░░░░░████╔═████║░██║░░██║██╔══██╗██╔═██╗░
+ * ██║░░░░░██║░░██║╚█████╔╝██████╔╝░░░██║░░░██║░╚███║███████╗░░░██║░░░░░╚██╔╝░╚██╔╝░╚█████╔╝██║░░██║██║░╚██╗
+ * ╚═╝░░░░░╚═╝░░╚═╝░╚════╝░╚═════╝░░░░╚═╝░░░╚═╝░░╚══╝╚══════╝░░░╚═╝░░░░░░╚═╝░░░╚═╝░░░╚════╝░╚═╝░░╚═╝╚═╝░░╚═╝
+ *  Copyright (c) 2026-2027 FrostNetwork
+ *  Created by FrostTeam.
+ *
+ *  This file is part of FrostCoreV2 and is protected by copyright law.
+ *  Unauthorized reproduction, distribution, or modification of this file
+ *  or any part of FrostNetwork software is strictly prohibited and may result
+ *  in severe civil and criminal penalties.
+ *
+ *  By using this software, you agree to the terms and conditions outlined in the EULA.
+ *  If you do not agree to these terms, you must not use this software.
+ */
+
+declare(strict_types=1);
+
+namespace FrostNetwork\SkyblockCore\entitys\vanillaEntitys\data\bedrock;
+
+use FrostNetwork\SkyblockCore\entitys\vanillaEntitys\entity\animal\MooshroomCowType;
+use pocketmine\utils\SingletonTrait;
+
+final class MooshroomCowTypeIdMap
+{
+    use SingletonTrait;
+
+    /**
+     * @var MooshroomCowType[]
+     *
+     * @phpstan-var array<int, MooshroomCowType>
+     */
+    private array $idToEnum = [];
+
+    /**
+     * @var int[]
+     *
+     * @phpstan-var array<int, int>
+     */
+    private array $enumToId = [];
+
+    private function __construct()
+    {
+        $this->register(MooshroomCowTypeIds::RED, MooshroomCowType::RED());
+        $this->register(MooshroomCowTypeIds::BROWN, MooshroomCowType::BROWN());
+    }
+
+    public function fromId(int $id): ?MooshroomCowType
+    {
+        return $this->idToEnum[$id] ?? null;
+    }
+
+    public function toId(MooshroomCowType $type): int
+    {
+        if (!isset($this->enumToId[$type->id()])) {
+            throw new \InvalidArgumentException('Type does not have a mapped ID');
+        }
+
+        return $this->enumToId[$type->id()];
+    }
+
+    private function register(int $id, MooshroomCowType $type): void
+    {
+        $this->idToEnum[$id] = $type;
+        $this->enumToId[$type->id()] = $id;
+    }
+}

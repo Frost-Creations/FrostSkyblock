@@ -1,0 +1,96 @@
+name: FrostCore
+main: FrostNetwork\SkyblockCore\Main
+version: 0.5.0
+api: [5.0.0]
+authors:
+  - Biswajit
+  - touch_grass83
+description: Core plugin for Frost SkyBlock server.
+
+permissions:
+  lang.cmd:
+    default: true
+  hub.cmd:
+    default: true
+  economy.cmd:
+    default: true
+  economy.balance:
+    default: true
+  economy.admin:
+    default: op
+  gems.cmd:
+    default: true
+  gems.balance:
+    default: true
+  gems.admin:
+    default: op
+  recipe.cmd:
+    default: op
+  vault.cmd:
+    default: op
+  potionbag.cmd:
+    default: op
+  launchpad.cmd:
+    default: op
+  rank.cmd:
+    default: op
+  fly.cmd:
+    default: op
+  admin.cmd:
+    default: op
+  logs.cmd:
+    default: op
+  world.cmd:
+    default: op
+  world.create.cmd:
+    default: op
+  world.delete.cmd:
+    default: op
+  world.teleport.cmd:
+    default: op
+  world.list.cmd:
+    default: op
+  world.load.cmd:
+    default: op
+  world.unload.cmd:
+    default: op
+  bazaar.cmd:
+    default: op
+  coop.cmd:
+    default: true
+  settings.cmd:
+    default: true
+  visit.cmd:
+    default: true
+  auction.cmd:
+    default: op
+  wand.cmd:
+    default: true
+  portal.create.cmd:
+    default: op
+  npc.cmd:
+    default: op
+  shop.cmd:
+    default: op
+  bank.cmd:
+    default: op
+  slayer.cmd:
+    default: true
+  setzone.cmd:
+    default: op
+  clearzombies.cmd:
+    default: op
+  spawnslayer.cmd:
+    default: op
+  godmode.cmd:
+    default: op
+  brewrecipe.cmd:
+    default: op
+  pet.cmd:
+    default: true
+  pet.admin:
+    default: op
+  cookie.cmd:
+    default: true
+
+
