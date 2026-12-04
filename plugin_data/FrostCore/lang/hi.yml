@@ -1,0 +1,510 @@
+#
+# ███████╗██████╗░░█████╗░░██████╗████████╗███╗░░██╗███████╗████████╗░██╗░░░░░░░██╗░█████╗░██████╗░██╗░░██╗
+# ██╔════╝██╔══██╗██╔══██╗██╔════╝╚══██╔══╝████╗░██║██╔════╝╚══██╔══╝░██║░░██╗░░██║██╔══██╗██╔══██╗██║░██╔╝
+# █████╗░░██████╔╝██║░░██║╚█████╗░░░░██║░░░██╔██╗██║█████╗░░░░░██║░░░░╚██╗████╗██╔╝██║░░██║██████╔╝█████═╝░
+# ██╔══╝░░██╔══██╗██║░░██║░╚═══██╗░░░██║░░░██║╚████║██╔══╝░░░░░██║░░░░░████╔═████║░██║░░██║██╔══██╗██╔═██╗░
+# ██║░░░░░██║░░██║╚█████╔╝██████╔╝░░░██║░░░██║░╚███║███████╗░░░██║░░░░░╚██╔╝░╚██╔╝░╚█████╔╝██║░░██║██║░╚██╗
+# ╚═╝░░░░░╚═╝░░╚═╝░╚════╝░╚═════╝░░░░╚═╝░░░╚═╝░░╚══╝╚══════╝░░░╚═╝░░░░░░╚═╝░░░╚═╝░░░╚════╝░╚═╝░░╚═╝╚═╝░░╚═╝
+#  Copyright (c) 2026-2027 FrostNetwork
+#  Created by FrostTeam
+#
+#  This file is part of FrostCoreV2 and is protected by copyright law.
+#  Unauthorized reproduction, distribution, or modification of this file
+#  or any part of FrostNetwork software is strictly prohibited and may result
+#  in severe civil and criminal penalties.
+#
+#  By using this software, you agree to the terms and conditions outlined in the EULA.
+#  If you do not agree to these terms, you must not use this software.
+#
+
+
+join:
+  message: "§eYou are playing on profile §b{profile}§e!\n§8Profile ID: {id}"
+
+# SkyblockMenu Messages
+skyblockmenu:
+  title: "§rSkyblock Menu"
+  content: "§7Choose the option you want.\n"
+
+  statistics: "§rView Stats"
+  your-skill: "§rYour Skills"
+  fast-travel: "§rFast Travel"
+  collections: "§rCollections"
+  recipe-book: "§rRecipe Book"
+  crafting-table: "§rCrafting Table"
+  trade: "§rTrade"
+  personal-bank: "§rPersonal Bank"
+  quest: "§rQuests"
+  accessory: "§rAccessory"
+  account: "§rMy Profiles"
+
+bank:
+  title: "Bank Menu"
+  content: "§7Current balance : §6{balance}\n§7Current Acconnt : {bankLevel}\n§7Current Limit : §e{limit}\n\n§7Store coins in the bank to keep tham safe while you go on adventure!\n\n§7You will earn §6{interest} §7interest on every session.\n"
+  withdraw:
+    success: "§aSuccessfully withdraw {amount} from bank."
+    zero: "§cYou don't have any money in your bank."
+    invalid: "§cInvalid amount. Amount must be a positive number."
+    insufficient: "§cYou don't have enough money in your bank."
+  deposit:
+    success: "§aSuccessfully deposit {amount} to bank."
+    invalid: "§cInvalid amount. Amount must be a positive number."
+    insufficient: "§cYou don't have enough money in your purse."
+    limit-reached: "§cYou reached your account balance limit update your account to increase it."
+  upgrade:
+    content: "§7Current Balance: §6{balance}\n§7Upgrade To: {name}\n\n§7New Balance Limit: §e{limit}\n\n§aInterest: \n§r{interest}\n\n§7Maximum Interest: §a{maxInterest} \n\n§eUpgrade Cost:\n{itemName} §7x{itemCount}\n§6{amount} Coins\n\n§eGold Collection Required: §c{collection}\n"
+    insufficient: "§cYou don't have enough money in your purse."
+    max: "§aYour bank account reached max level."
+
+travel:
+  title: "§rFast Travel"
+  description: "§7Choose the area you want to travel.\n"
+  island: "§rTrevel To Island"
+  hub: "§rTrevel To Hub"
+
+# Profile Menu
+profilemenu:
+  title: "§rProfile Menu"
+  content: "§7You have multiple profile in §eFrostNetwork §7Skyblock!\n\n§7Each profile is §aindependeent from each other §7and there are no\n§7connections between your profiles.\n\n§rProfile Slots:"
+  type-title: "§rCreate Profile"
+  type-content: "§7Please select the profile type you want to create."
+  create: "§rCreate Profile"
+  limit: "§cYou have reached the maximum number of profiles."
+  switch-title: "§rSwitch Profile"
+  switch: "§eSwitch Profile"
+  delete: "§cDelete Profile"
+  leave: "§cLeave Profile"
+  delete-title: "§rDelete Profile"
+  delete-content: "§7Are you sure you want to delete your profile?"
+  leave-title: "§rLeave Profile"
+  leave-content: "§7Are you sure that you want to leave this profile?"
+  current-title: "§aCurrent Profile"
+  visitor-title: "§aVisitor Settings"
+  change-title: "§aChange Profile"
+  change-content: "§7Are you sure that you want to set the location you're standing as the new island spaunpoint? §e({location}), §7Visitors and the island members will be spawned in your current location if you change the island's spaunpoint.\n\n§7You need to pay §e10,000 §ein order to do this."
+  coop-title: "§rCoop Settings"
+  coop-content: "§cWarning:§e FrostNetwork §7is in no way responsible in case of any fraud/theft."
+  coop-invite-title: "§rInvite Coop"
+  coop-invite-sent: "§aCoop invite sent to §b{player}§a"
+  coop-invite-received: "§aYou received a coop invite from §b{player}§a which expired after §c60s\n§ause /coop accept to accept the invite."
+  manager-title: "§rManager Settings"
+  kick-title: "§rKick Player"
+  kick-content: "§7Are you sure you want to kick §b{player}§a from your profile?"
+  trasfer-title: "§rTransfer Ownership"
+  owner-title: "§rOwner Settings"
+  owner-content: "§7Are you sure you want to trasfer ownership to §b{player}§a of your profile?"
+  coop-invite-expired: "§cCoop invite from §e{player} §chas expired."
+  coop-request-title: "§rCoop Request"
+  coop-request-content: "§7Choose the player profile you want to join.\n"
+
+coop:
+  usage: "§eUsage: /coop invite/accept <player>"
+  join: "§aSuccessfully join {profile}`s profile."
+  join-you: "§a{player} has joined your profile."
+  kick: "§cYou are kicked from §e{player}`s§c Profile."
+  you-kick: "§aYou kick §e{player}§a from your profile."
+  leave: "§aSuccessfully leave the §e{profile} profile"
+
+# Messages
+no-permission: "§cYou don't have permission to perform this action."
+server-full: "§cThe server is full!."
+server-offline: "§cThe Server Is Currently Offline."
+void_dead: "§r§7Oh no! You fell into the void!"
+rank-expired: "§r§cYour {rank} rank has expired."
+player_die: "§c §r§7You died and lost §e{amount}§7 coins!"
+cant-fly: "§cYou can't fly here!"
+cant-delete-profile: "§cYou can't delete your profile until you kick all members."
+profile-deleted: "§cYour profile §e{profile} §chas been deleted."
+no-money: "§cYou don't have enough money to perform this action."
+spawn-set: "§aSuccessfully set spawn point on your location."
+item-drop-warning: "§aYour dropped item can only pickup by your profile members.\n§r§7Use the trade system to trade with other players.\n§eTo disable this notification, use §b/settings§e."
+chat-cooldown: "§cYou're sending messages to fast, please slow down"
+bad-word: "§cyou can't abuse in chat!"
+no-members: "§cThis profile don't have any coops."
+island-lock: "§cThis island don't allow guests."
+incomplete-quest: "§cPlease complete your objective first."
+island-full: "§cThis island reached its maximum guest capacity."
+island-member-join: "§e{name} §7Visit your island."
+no-bank-permission: "§cYou don't have co-op bank permission in this profile."
+island-banned: "§cYou are banned from this island!"
+
+#jerry 
+not-in-island-world: "§cLeave me alone!"
+not-in-island-world1: "§cI don't talk to guests! Go away!"
+not-in-island-world2: "§cI refuse to talk to guests!"
+jerry_title: "§6§lJerry - Your Assistant"
+jerry_patch: "§ePatch Notes"
+visters_settings: "§eVisiters Settings"
+jerry_visit: "§eVisit Islands"
+jerry_move: "§eMove Jerry"
+talk-to-jerry: 
+  - "§eJerry: §rYour SkyBlock island is part of a much larger universe."
+  - "§eJerry: §rThe SkyBlock universe is full of islands to explore and resources to discover!."
+  - "§eJerry: §rUse the §5Portal §rto warp to the first of those islands - the SkyBlock Hub!."
+
+talk-to-weaponsmith:
+  - "§eWeaponsmith: §rWelcome to my shop, adventurer!"
+  - "§eWeaponsmith: §rA sharp blade is the difference between life and death out there."
+  - "§eWeaponsmith: §rMonsters in the wild hit hard. Make sure you're well-equipped with a good sword!"
+  - "§eWeaponsmith: §rClick me again to purchase and equip yourself with a weapon!"
+
+talk-to-elizabeth:
+  - "§eElizabeth: §rHello! Welcome to SkyBlock!"
+  - "§eElizabeth: §rI oversee city projects, community upgrades, and account features for our realm."
+  - "§eElizabeth: §rRemember that safety in SkyBlock starts with you!"
+  - "§eElizabeth: §rHere, take this Booster Cookie!"
+  - "§eElizabeth: §rA Booster Cookie grants you perks and access to some convenient commands for 4 days."
+  - "§eElizabeth: §rEating a Booster Cookie also gives you the ability to earn Bits to spend in the Bits shop."
+  - "§eElizabeth: §rThat should be good enough regarding the Booster Cookie. I hope you enjoy using it!"
+
+talk-to-wumpus:
+  - "§eWumpus: §rHello there, traveler! Welcome to FrostNetwork."
+talk-to-wumpus-christmas:
+  - "§eWumpus: §rMerry Christmas! Hope you're enjoying the holiday season!"
+talk-to-wumpus-easter:
+  - "§eWumpus: §rHappy Easter! Have you found any eggs around the hub?"
+talk-to-wumpus-halloween:
+  - "§eWumpus: §rBoo! Happy Halloween! Watch out for spooky monsters."
+talk-to-wumpus-leprechaun:
+  - "§eWumpus: §rTop of the morning to you! May the luck of the Irish be with you."
+talk-to-wumpus-summer:
+  - "§eWumpus: §rAh, summer time! Grab some shade and enjoy the sun."
+
+talk-to-lore-adventurer-2:
+  - "§eLore Adventurer: §rGreetings! I have traveled far and wide across many realms."
+  - "§eLore Adventurer: §rThere are many secrets hidden throughout FrostNetwork SkyBlock."
+  - "§eLore Adventurer: §rKeep your eyes open and explore every nook and cranny!"
+
+#npcs talk
+adam-talk:
+  - "§r§7(1/11) §r§l§bAdam: §r§7Welcome {username}! Have you heard about the Skills system in FrostNetwork Skyblock?"
+  - "§r§7(2/11) §r§l§6{username}: §r§7No, I haven't. What are Skills?"
+  - "§r§7(3/11) §r§l§bAdam: §r§7Skills are abilities that you can level up by performing various activities in the game. There are nine different skills in total, each with their own benefits and rewards."
+  - "§r§7(4/11) §r§l§6{username}: §r§7What are the different skills and how do I level them up?"
+  - "§r§7(5/11) §r§l§bAdam: §r§7The skills are Farming, Mining, Combat, Foraging, Fishing, Enchanting, Alchemy, Taming, and Carpentry. Each skill has its own unique way to level up, such as breaking crops for Farming, killing monsters for Combat, or chopping down trees for Foraging."
+  - "§r§7(6/11) §r§l§6{username}: §r§7What benefits do I get for leveling up my skills?"
+  - "§r§7(7/11) §r§l§bAdam: §r§7Leveling up your skills can provide various benefits such as increased damage, better loot drops, faster farming times, and more efficient resource gathering. Additionally, leveling up certain skills can unlock special abilities and perks."
+  - "§r§7(8/11) §r§l§6{username}: §r§7How do I track my skill progress?"
+  - "§r§7(9/11) §r§l§bAdam: §r§7You can track your skill progress in your Skyblock Menu, by clicking on the Skills section. There, you can see your current skill level, progress towards the next level, and the benefits and rewards for each level."
+  - "§r§7(10/11) §r§l§bAdam: §r§7I hope this has been helpful! If you have any more questions, feel free to ask. Good luck on your skill leveling journey!"
+  - "§r§7(11/11) §r§l§3Adam: §r§7It's time you meet my friend §fRenna§7, she loves talking to newcomers like you!"
+adam-unlock:
+  - ""
+  - "§r§l§6            NEW QUEST: §r§e§lTalk to Adam"
+  - "§r§7As seleric said, find and talk to adam, he shouldn't be far from here."
+  - ""
+
+gared-talk:
+  - "§r§7(1/9) §r§l§3Gared: §r§7Hello there!"
+  - "§r§7(2/9) §r§l§3Gared: §r§7I'm assuming §bYekrut §7told you to talk to me?"
+  - "§r§7(3/9) §r§l§3Gared: §r§7Well, welcome to FrostNetwork!"
+  - "§r§7(4/9) §r§l§3Gared: §r§7It's an open world minecraft server, with skyblock islands!"
+  - "§r§7(5/9) §r§l§3Gared: §r§7You'll be able to enter your own island once you're done doing your quests."
+  - "§r§7(6/9) §r§l§3Gared: §r§7Yes, chat is disabled for only you during the mean time, to prevent any interruption with npc dialogs."
+  - "§r§7(7/9) §r§l§3Gared: §r§7Fear not, it will be enabled soon!"
+  - "§r§7(8/9) §r§l§3Gared: §r§7Find and talk to Seleric, He's not far from where i am."
+  - "§r§7(9/9) §r§l§3Gared: §r§7I work for the King, here's some diamonds, you can spend them or use them in the future." 
+gared-unlock:
+  - ""
+  - "§r§l§6            QUEST COMPLETE: §r§e§lTalk to Gared"
+  - "§r§7As what Adam said, he's not far from here, look around maybe?"
+  - ""
+
+jade-talk:
+  - "§r§7(1/10) §r§l§3Jade: §r§7Welcome, adventurer! I'm Jade, and I'm here to help you with your accessories."
+  - "§r§7(2/10) §r§l§6{username}: §r§7Hi, Jade. I've been playing Skyblock for a while now, but I'm still a bit confused about accessories. Can you help me out?"
+  - "§r§7(3/10) §r§l§3Jade: §r§7Of course, I'd be happy to help. Accessories are items that you can wear to boost your stats and abilities in combat."
+  - "§r§7(4/10) §r§l§6{username}: §r§7Oh, I see. So how do I get accessories?"
+  - "§r§7(5/10) §r§l§3Jade: §r§7There are a few different ways to obtain accessories. You can craft them using recipes, buy them from the Auction House or NPCs, or get them as drops from various enemies in Skyblock."
+  - "§r§7(6/10) §r§l§6{username}: §r§7That makes sense. So, what are the different types of accessories?"
+  - "§r§7(7/10) §r§l§3Jade: §r§7There are several different types of accessories, each with their own unique benefits. There are rings, talismans, artifacts, and more."
+  - "§r§7(8/10) §r§l§6{username}: §r§7Can you give me an example of what a ring does?"
+  - "§r§7(9/10) §r§l§3Jade: §r§7Sure thing. Rings are accessories that you can wear in your ring slot to provide various benefits, such as increased defense or health regeneration."
+  - "§r§7(10/10) §r§l§3Jade: §r§7That's a brief overview of accessories in Skyblock. If you ever need more help or have any questions, don't hesitate to ask me or any of the other NPCs around here. Good luck, adventurer!"
+jade-unlock:
+  -  ""
+  - "§r§l§6            NEW QUEST: §r§e§lTalk to Jade"
+  - "§r§7As Luke said, find and talk to Jade, he shouldn't be far from here."
+  - ""
+
+luke-talk:
+  - "§r§7(1/8) §r§l§eLuke: §r§7Oh, hey there {username}. Looking for a companion to help you out in your adventures?"
+  - "§r§7(2/8) §r§l§6{username}: §r§7Yeah, I've heard a lot about custom Enchanting in Skyblock. Can you tell me more about them?"
+  - "§r§7(3/8) §r§l§eLuke: §r§7Sure thing! custom enchanting is same like vanilla but companions that provide extra various benefits to players. They can help you fight, mine, farm, and even collect items."
+  - "§r§7(4/8) §r§l§6{username}: §r§7That sounds great! How do i get custom enchant?"
+  - "§r§7(5/8) §r§l§eLuke: §r§7You can get enchant through various ways. Some enchant can be obtained by crafting, while others can be obtained through the enchanting table."
+  - "§r§7(6/8) §r§l§6{username}: §r§7What are the benefits of having a enchant on a item?"
+  - "§r§7(7/8) §r§l§eLuke: §r§7Enchants can provide various benefits to players, such as increasing your stats, providing extra damage in combat, or even helping you collect items. Some pets can also grant you special abilities or perks."
+  - "§r§7(8/8) §r§l§eLuke: §r§7It's time you meet my friend §fLuke§7, §bHe should be close to spawn"
+luke-unlock:
+  - ""
+  - "§r§l§6            NEW QUEST: §r§e§lTalk to Luke"
+  - "§r§7As Walter said, find and talk to Luke, he should be close to spawn."
+  - ""
+
+renna-talk:
+  - "§r§7(1/8) §r§l§6Renna: §r§7Hello there {username}, what can I help you with today?"
+  - "§r§7(2/8) §r§l§b{username}: §r§7Hi Renna, I wanted to ask about collections. What are they exactly?"
+  - "§r§7(3/8) §r§l§6Renna: §r§7Collections are groups of items that can be obtained by playing the game, such as killing monsters, fishing, or farming. When you complete a collection, you can claim rewards such as items or coins."
+  - "§r§7(4/8) §r§l§b{username}: §r§7How do I start a collection?"
+  - "§r§7(5/8) §r§l§6Renna: §r§7You can start a collection by obtaining the first item in that collection. For example, to start the Wheat collection, you need to obtain one piece of wheat. You can then view your progress and claim rewards by opening your Skyblock Menu and selecting the Collections tab."
+  - "§r§7(6/8) §r§l§b{username}: §r§7Are there any benefits to completing collections?"
+  - "§r§7(7/8) §r§l§6Renna: §r§7Yes, besides the rewards you get from claiming them, completing collections can also unlock perks such as faster minion production or increased mob spawn rates. It's definitely worth it to work on completing collections as you play through the game."
+  - "§r§7(8/8) §r§l§3Renna: §r§7It's time you meet my friend §fWalter§7, he loves talking to newcomers like you!"
+renna-unlock:
+  - ""
+  - "§r§l§6            NEW QUEST: §r§e§lTalk to Renna"
+  - "§r§7As Adam said, find and talk to Renna, he shouldn't be far from here."
+  - ""
+
+seleric-talk:
+  - "§r§7[1/7] §r§l§3Seleric: §r§7Greetings, {username}. Welcome to FrostNetwork Skyblock!"
+  - "§r§7[2/7] §r§l§3Seleric: §r§7Before you begin your journey, it's important to understand your core player stats. These stats are crucial for your survival in this world."
+  - "§r§7[3/7] §r§l§3Seleric: §r§7There are seven core stats that you should be aware of: §cHealth, §6CritDamage, §6CritChance, §cStrength, §bIntelligence, §fSpeed, §aDefense"
+  - "§r§7[4/7] §r§l§6{username}: §r§7How can I improve my stats?"
+  - "§r§7[5/7] §r§l§3Seleric: §r§7You can improve your stats in several ways. One way is to equip better armor and weapons, which can give you additional bonuses to your stats."
+  - "§r§7[6/7] §r§l§3Seleric: §r§7Another way to improve your stats is to level up your skills, which can give you passive bonuses to your stats. You can also collect items and complete collections to unlock more bonuses."
+  - "§r§7[7/7] §r§l§3Seleric: §r§7Remember to keep an eye on your stats and try to improve them whenever possible. It could mean the difference between life and death in this world. Good luck!"
+seleric-unlock:
+  - ""
+  - "§r§l§6            NEW QUEST: §r§e§lTalk to Seleric"
+  - "§r§7As what Gared said, he's not far from here, look around maybe?"
+  - ""
+
+walter-talk:
+  - "§r§7[1/9] §r§6Walter: §r§7Hello there, welcome to Walter's (invisible) Workshop! What can I do for you today?"
+  - "§r§7[2/9] §r§l§b{username}: §r§7Hi Walter! I'm interested in crafting some items, can you tell me more about it?"
+  - "§r§7[3/9] §r§6Walter: §r§7Certainly! Crafting is an essential part of FrostNetwork Skyblock, and you'll need to know how to do it to progress in the game. Each item in the game has a recipe, which is a specific combination of materials and items that you need to have in order to create it."
+  - "§r§7[4/9] §r§l§b{username}: §r§7How do I find out what the recipes are?"
+  - "§r§7[5/9] §r§6Walter: §r§7There are a few ways. Some recipes can be found by unlocking collections, which are groups of related items that you can obtain and level up to gain rewards. Others can be obtained by purchasing recipe books from various NPCs around the map, or by completing certain quests or challenges."
+  - "§r§7[6/9] §r§l§b{username}: §r§7That sounds complicated. Is there an easy way to keep track of all the recipes I've unlocked?"
+  - "§r§7[7/9] §r§6Walter: §r§7Yes! You can keep track of your unlocked recipes by opening the Recipe Book in your SkyBlock Menu. This will show you a list of all the recipes you have unlocked, as well as the ones you have yet to discover. You can also use the search function to look for specific items or materials."
+  - "§r§7[8/9] §r§l§b{username}: §r§7That's really helpful, thanks Walter! Is there anything else I should know about crafting?"
+  - "§r§7[9/9] §r§6Walter: §r§7Well, each recipe requires a specific set of materials, which can be obtained through various means such as farming, mining, or trading with other players. You'll also need to have the appropriate crafting station, such as a workbench or an anvil, to create certain items. But don't worry, I'm sure you'll get the hang of it in no time! Good luck, and happy crafting!"
+walter-unlock:
+  - ""
+  - "§r§l§6            NEW QUEST: §r§e§lTalk to Walter"
+  - "§r§7As Renna said, find and talk to Walter, he shouldn't be far from here."
+  - ""
+
+yekrut-talk:
+  - "§r§7[1/3] §r§2Yekrut: §r§aGreetings {username}, Welcome to §bFrostNetwork Skyblock!"
+  - "§r§7[2/3] §r§2Yekrut: §r§aBefore you begin, let's have you explore the place and get comfy, please §bFind §7and §bTalk to Gared."
+  - "§r§7[3/3] §r§2Yekrut: §r§aHere's some tools to get you started."
+  - ""
+  - "§r§7* Yekrut is Handing you something *"
+yekrut-unlock:
+  - ""
+  - "§r§l§6» NEW QUEST: §r§e§lTalk to Gared"
+  - "§r§7Talk to Gared to begin your adventure."
+  - ""
+
+#minion
+max-minion: "§eThis minion is already at max level!"
+minion-no-update: "§cYou don't have enough §a{item}§c to upgrade this minion!"
+minion-update: "§aYour minion has been upgraded to §b{level}§a!"
+minion-limit: "§eYour minion limit increase to : §6{limit}"
+minion-reached-limit: "§cYou Reached Your Minion Limit Check Minion Collection For More Limit."
+minion-placed: "§rYou Placed §e(§6{current}§r/§c{limit}§e)§r!"
+
+# Collection Messages
+collection:
+  unlocked: "§a§lCollection Unlocked! §rYou have unlocked the §6{name} §acollection! Start gathering more to level it up!"
+
+# Auction Messages
+auction:
+  expired: "§e⚠ Your auction for §6{item}§e has expired! You can now claim your earnings or unsold item."
+  won: "§a🏆 You have won the auction for §6{item}§a! Use §e/ah claim§a to collect your item."
+  overbid: "§e⚠ You have been §coverbid§e on §6{item}§e by §b{player}§e with §6{amount}§e coins!"
+  max-active: "§cYou already have 10 active or unclaimed bids. Claim or finish them before bidding again!"
+  cancelled: "§cBid cancelled."
+  invalid-amount: "§cInvalid bid amount."
+  insufficient-bid: "§cYour bid must be at least the start bid of §e{amount}§c coins!"
+
+# Builder Wand Messages
+builder-wand:
+  empty: "§eWand inventory is empty, using your regular inventory instead."
+  invalid-direction: "§cInvalid placement direction."
+  no-undo: "§cNo action to undo."
+  undo-success: "§aUndo successful. Reverted §b{count}§a blocks."
+  insufficient-blocks: "§cYou don't have enough blocks. Required: §b{required}, Available: §b{available}"
+  place-error: "§cError placing block: {error}"
+  place-success: "§aPlaced §b{count}§a blocks successfully."
+
+# Objective Messages
+objective:
+  quest-completed: "§r\n§r§l§6» QUEST COMPLETED «\n§r§r {name}\n§r"
+
+# Profile Messages
+profile:
+  transfer-success: "§eTransferred ownership to §a{name}"
+  transfer-notify: "§eYou are now the owner of §a{profile}"
+
+# Chat Messages
+chat:
+  too-long: "§cYou Can't Type More Than 100 Letters At Once!"
+
+# Fly Messages
+fly:
+  usage: "§cUsage: /fly <true|false>"
+  disabled: "§eYour Fly Disabled Now!"
+
+# Staff Messages
+launchpad:
+  created: "Launchpad §c{name}§7 created"
+
+portal:
+  created: "Portal §c{name}§7 created and placed"
+
+world:
+  list-item: "§f- {world} §7({status})\n§e/world load {world} §7| §e/world unload {world}"
+
+# NPC Messages
+npc:
+  no-coop-permission: "§cYou don't have co-op permission to talk with Jerry."
+
+# Menu Messages
+menu:
+  admin-item-received: "§aYou received: §r{item}"
+
+# Anvil Messages
+anvil:
+  insufficient-xp: "§cYou dont have enough xp to do this!"
+
+# Communication Messages
+communication:
+  queued: "§eYour message is queued (ID: {message_id})"
+
+menu:
+  admin-item-received: "§aYou received: §r{item}"
+  anvil-insufficient-xp: "§cYou don't have enough XP to do this!"
+  auction-max-active: "§cYou already have 10 active or unclaimed bids!"
+  auction-cancelled: "§cBid cancelled."
+  auction-invalid-amount: "§cInvalid bid amount."
+  auction-insufficient-bid: "§cYour bid must be at least {amount} coins!"
+  auction-insufficient-current: "§cYou must bid higher than {amount} coins!"
+  auction-insufficient-increase: "§cYour new bid must be higher than your existing bid."
+  auction-insufficient-funds: "§cYou don't have enough coins for this bid increase! (Need {needed}, you have {balance})"
+  auction-bid-increased: "§aYou increased your bid by {amount} coins (New bid: {total})"
+  auction-bid-placed: "§aYou placed a bid of {amount} coins!"
+  auction-not-found: "§cThis auction listing could not be found."
+  auction-already-claimed: "§7You have already claimed this auction."
+  auction-not-eligible: "§7You are not eligible to claim this."
+  auction-claimed-success: "§aYou have successfully claimed your purchased item!"
+  auction-refund-success: "§aYour refund has been returned to your balance!"
+  auction-cancel-start-bid: "§cCancelled setting start bid."
+  auction-invalid-positive: "§cPlease enter a valid positive number!"
+  auction-start-bid-set: "§aStart bid set to {amount}"
+
+# Moderation Messages
+moderation:
+  player-not-found: "§cPlayer§b name §cnot found."
+  mute-success: "§aSuccessfully muted§b player §aReason:§7 reason"
+  unmute-success: "§aSuccessfully unmuted§b player §a."
+  tempmute-success: "§aSuccessfully muted§b player §a for§b duration §aReason:§7 reason"
+  you-muted: "§cYou have been muted by§b staff §c. Reason:§7 reason"
+  you-unmuted: "§aYou have been unmuted by§b staff §a."
+  you-tempmuted: "§cYou have been temporarily muted for§b duration §cby§b staff §cReason:§7 reason"
+  muted-remaining: "§cYou are muted for§b duration §clonger."
+  muted-permanently: "§cYou are permanently muted."
+  not-muted: "§cPlayer§b player §cis not muted."
+  ban-success: "§aSuccessfully banned§b player §a. Reason:§7 reason"
+  unban-success: "§aSuccessfully unbanned§b player §a."
+  tempban-success: "§aSuccessfully temporarily banned§b player §a for§b duration §aReason:§7 reason"
+  you-banned: "§cYou have been permanently banned by§b staff §cReason:§7 reason"
+  you-tempbanned: "§cYou have been temporarily banned for§b duration §cby§b staff §cReason:§7 reason"
+  not-banned: "§cPlayer§b player §cis not banned."
+  invalid-duration: "§cInvalid duration format. Use:§b format"
+
+# Craft Messages
+craft:
+  profile-ownership: "§eTransferred ownership to §a{name}"
+
+bazaar:
+  no_offer_available: "§cno offer available"
+  no_order_available: "§cno order available"
+  not_enough_money: "§cyou don't have enough money"
+  max_orders_reached: "§cyou can't create more than 5 orders"
+  order_created: "§aorder created §e{ITEM} §afor §e{PRICE} per unit"
+  offer_created: "§aoffer created §e{ITEM} §afor §e{PRICE} per unit"
+  not_enough_items: "§cyou don't have that much items in your inventory"
+  max_offers_reached: "§cyou can't create more than 5 offers"
+  inventory_full: "§cyour inventory is full"
+  order_claimed: "§aorder claimed"
+  order_cancelled: "§corder cancelled"
+  offer_cancelled: "§coffer cancelled"
+  offer_sold: "§eBazaar §6>> §ayour offer of §e{ITEM} §ahas been sold"
+  order_filled: "§eBazaar §6>> §ayour order of §e{ITEM} §ahas been filled"
+  collect_via_manage: "§eBazaar §6>> §ayou can collect it via manage order in bazaar"
+  menu_title: "§3Bazaar"
+  order_menu_title: "§bBazaar"
+  count_menu_title: "§bBazaar §3Count"
+  manage_menu_title: "§bBazaar §3Manage"
+  order_create_menu_title: "§bBazaar §3Order"
+  offer_create_menu_title: "§bBazaar §3Offer"
+
+# Economy Messages
+economy:
+  usage: "§eUsage: /economy <balance|add|remove|set>"
+  balance: "§aYour balance is §e${balance}"
+  add-success: "§aSuccessfully added §e${amount} §ato §b{player}§a's balance."
+  add-receive: "§aYou received §e${amount} §ain your balance."
+  remove-success: "§aSuccessfully removed §e${amount} §afrom §b{player}§a's balance."
+  remove-receive: "§c§e${amount} §cwas removed from your balance."
+  set-success: "§aSuccessfully set §b{player}§a's balance to §e${amount}§a."
+  set-receive: "§aYour balance has been set to §e${amount}§a."
+  invalid-amount: "§cInvalid amount. Amount must be positive."
+  player-not-found: "§cPlayer not found."
+  insufficient-funds: "§cPlayer does not have enough money."
+
+# gems Messages
+gems:
+  usage: "§eUsage: /gems <balance|add|remove|set>"
+  balance: "§aYour balance is §e${balance}"
+  add-success: "§aSuccessfully added §e${amount} §ato §b{player}§a's balance."
+  add-receive: "§aYou received §e${amount} §ain your balance."
+  remove-success: "§aSuccessfully removed §e${amount} §afrom §b{player}§a's balance."
+  remove-receive: "§c§e${amount} §cwas removed from your balance."
+  set-success: "§aSuccessfully set §b{player}§a's balance to §e${amount}§a."
+  set-receive: "§aYour balance has been set to §e${amount}§a."
+  invalid-amount: "§cInvalid amount. Amount must be positive."
+  player-not-found: "§cPlayer not found."
+  insufficient-funds: "§cPlayer does not have enough gems."
+
+# World Messages
+world:
+  usage: "§eUsage: /world <create|delete|teleport|list|load|unload> [args]"
+  create:
+    already_exists: "§cWorld '{world}' already exists."
+    success: "§aWorld '{world}' created successfully."
+  delete:
+    not_found: "§cWorld '{world}' not found."
+    success: "§aWorld '{world}' deleted successfully."
+  teleport:
+    not_found: "§cWorld '{world}' not found."
+    not_loaded: "§cWorld '{world}' is not loaded."
+    player_not_found: "§cPlayer '{player}' not found."
+    player_success: "§aTeleported {player} to world '{world}'."
+    self_success: "§aTeleported to world '{world}'."
+    console_error: "§cThis command can only be used by players."
+  list:
+    header: "§eAvailable Worlds:"
+    worlds: "§f{worlds}"
+  load:
+    not_found: "§cWorld '{world}' not found."
+    already_loaded: "§cWorld '{world}' is already loaded."
+    success: "§aWorld '{world}' loaded successfully."
+  unload:
+    not_loaded: "§cWorld '{world}' is not loaded."
+    success: "§aWorld '{world}' unloaded successfully."
+
+# Visit Menu Messages
+visit:
+  player-not-found: "§cPlayer not found."
+  no-profiles: "§cNo profiles found for this player."
+  invalid-profile-data: "§cInvalid profile data."
+
+# Trade Menu Messages
+trade:
+  successful: "§atrade successful"
+  cancelled: "§ctrade cancelled"

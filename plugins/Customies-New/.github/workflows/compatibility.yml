@@ -1,0 +1,70 @@
+name: Axolotl protocol compatibility
+
+on:
+  push:
+    paths: ['src/**', 'tests/**', 'tools/**', 'plugin.yml', '.github/workflows/compatibility.yml', 'examples/CustomiesShowcase/src/**', 'examples/CustomiesShowcase/tests/**', 'examples/CustomiesShowcase/resource_pack/**', 'website/authoring*', 'website/migration*', 'website/check-*.php', 'website/package*.json']
+  pull_request:
+    paths: ['src/**', 'tests/**', 'tools/**', 'plugin.yml', '.github/workflows/compatibility.yml', 'examples/CustomiesShowcase/src/**', 'examples/CustomiesShowcase/tests/**', 'examples/CustomiesShowcase/resource_pack/**', 'website/authoring*', 'website/migration*', 'website/check-*.php', 'website/package*.json']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-22.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: release-26.60
+            host: f5e6a67fdf2108cf63196c06db1eb5c0d400d4c8
+            protocol: ''
+          - name: stable-26.60
+            host: 61eb9b4e23457145efd39ae4785825d4045c765f
+            protocol: ''
+          - name: protocol-master-26.60
+            host: 61eb9b4e23457145efd39ae4785825d4045c765f
+            protocol: 'dev-master#64eae48f05b8d1e4d474ead89711600996f1c5af'
+    name: ${{ matrix.name }} / PHP 8.4
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/checkout@v6
+        with:
+          repository: axolotl-pm/PocketMine-MP
+          ref: ${{ matrix.host }}
+          path: .compat/host
+      - uses: axolotl-pm/setup-php-action@1.0.0
+        with:
+          php-version: '8.4'
+          install-path: './bin'
+          pm-version-major: 5
+      - name: Install locked host dependencies
+        working-directory: .compat/host
+        run: composer install --no-dev --prefer-dist --no-interaction --no-progress
+      - name: Test pinned protocol development commit
+        if: matrix.protocol != ''
+        working-directory: .compat/host
+        env:
+          PROTOCOL_REF: ${{ matrix.protocol }}
+        run: composer require "axolotl-pm/bedrock-protocol:$PROTOCOL_REF" --update-no-dev --prefer-dist --no-interaction --no-progress
+      - name: Host contract report
+        run: php tools/doctor.php .compat/host
+      - name: State, cache and wire codec regressions
+        run: php tests/protocol.php .compat/host
+      - name: Mojang 26.60 components and command removal
+        run: php tests/mc2660.php .compat/host
+      - name: Showcase and documentation PHP integration
+        run: php examples/CustomiesShowcase/tests/guide.php .compat/host
+      - name: Slab placement and mesh collision against vanilla
+        run: |
+          php examples/CustomiesShowcase/tests/shapes.php .compat/host
+          git diff --exit-code -- website/shape-fixtures.json
+      - name: Install pinned migration parser and archive tools
+        run: npm ci --prefix website --ignore-scripts
+      - name: Generated PHP classes against the host
+        run: |
+          node website/authoring.test.cjs --fixtures .compat/authoring.json
+          php website/check-php.php .compat/host .compat/authoring.json
+          node website/migration.test.cjs --fixtures .compat/migration.json
+          php website/check-migration.php .compat/host .compat/migration.json
